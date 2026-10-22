@@ -19,13 +19,13 @@ ElGamal暗号を実装したら，その準同型性を用いて実際にいく�
 次のコマンドをターミナルで実行し，本リポジトリを取得してください．
 
 ```bash
-git clone https://github.com/uecconsecexp/consec2025_he_template.git consec2025_he
+git clone https://github.com/uecconsecexp/consec2026_he_template.git consec2026_he
 ```
 
 次のコマンドを実行し，依存パッケージ及び仮想環境の構築をしてください．
 
 ```bash
-cd consec2025_he
+cd consec2026_he
 uv sync
 ```
 
