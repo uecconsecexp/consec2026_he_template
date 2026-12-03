@@ -90,7 +90,7 @@ uv run pytest
 1. `tests/test_kadai3.py`の`TestKadai3`クラスの指示コメントに従って，正しく加算及びスカラー倍ができているかを確認するテストを書け．なお，テストを実行するコマンドはそれぞれ以下である．
 
     ```bash
-    uv run pytest tests/test_kadai3.py::TestKadai3::test_hmul -v
+    uv run pytest tests/test_kadai3.py::TestKadai3::test_hadd -v
     uv run pytest tests/test_kadai3.py::TestKadai3::test_hscalar -v
     ```
 1. `tests/test_kadai3.py`にある`TestKadai3`クラスの指示コメントに従って，加算及びスカラー倍を計算するプログラム及びテストを書け．
